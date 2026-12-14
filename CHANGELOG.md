@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## [0.2.4] — 2026-12-14
+- Sesión 01: bienvenida, elección del caso, diagnóstico digital inicial de ocho ámbitos y objetivo verificable; ficha de autoevaluación privada reutilizable al finalizar la sesión 08.
+- Introducción a investigación de mercados, cliente, necesidad, competencia, propuesta de valor y cuatro tipos de canales de venta; miniejercicio de preguntas e hipótesis para conectar con Google Trends.
+- Guía y ejercicio de la sesión 01 desarrollados documentalmente de principio a fin; se conservan 150 minutos por sesión y 20 horas totales.
+- Pendientes de pilotaje: comprobar tiempos, accesibilidad y funciones y límites vigentes de las herramientas. No se modifica la evaluación global ni se exige la publicación de datos.
+
 ## [0.2.3] — 2026-12-14
 - Sesión 01: bloque de IA aplicada a la investigación comercial (25 minutos), análisis de CSV de Trends con ChatGPT, investigación con Perplexity y contraste de fuentes oficiales, DAFO y estrategia comercial con plan de 30 días.
 - Tres prompts reutilizables, fichas de verificación, alternativa manual sin IA y ampliación opcional con NotebookLM.
