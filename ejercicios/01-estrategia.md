@@ -39,9 +39,57 @@ Completa esta ficha en tu espacio privado:
 | Evidencia guardada (CSV/captura, fuente: Google Trends) | |
 | Hipótesis comercial y cómo comprobarla | |
 
-## Práctica C — Contrasta y define tu oportunidad (resto de la sesión)
+## Práctica C — Investiga a la competencia (20 minutos)
 
-Contrasta tres referencias comerciales, anotando fuente, fecha, oferta y precio si está publicado. Diferencia hechos e hipótesis. Define cliente, propuesta de valor, canal y objetivo medible.
+Continúa con el producto de la práctica B o utiliza la miel artesanal como caso guiado. Consulta el [manual de la sesión](../sesiones/01-estrategia.md).
+
+1. Google Shopping (7 min): busca el producto desde cero y prueba variantes como tamaño, origen, calidad y formato regalo. Abre la tienda original, distingue resultados patrocinados y anota precio, cantidad, envío y fecha.
+2. Google Maps (6 min): busca negocios relacionados en tu zona o mercado objetivo. Revisa fichas y reseñas recientes de distintas valoraciones. Anota patrones sin guardar datos personales de los autores. Identifica si son competidores o potenciales colaboradores.
+3. Google Search (7 min): prueba comillas, exclusión con -, site: y filetype: según tu necesidad. Abre al menos una web comercial y observa cómo presenta y vende sus productos.
+
+Registra al menos tres referencias comerciales distintas en total, procurando cubrir las tres herramientas. Si Shopping no resulta adecuado para tu actividad, utiliza otra fuente pública de oferta comercial. No inventes precios ni rellenes datos desconocidos.
+
+| Referencia y tipo (producto, negocio o web) | Herramienta | Enlace y fecha | Oferta y precio / cantidad | Precio unitario y envío (si procede) | Diferenciación o necesidad observada |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+
+**Ejercicio de precio unitario:** calcula el precio por kg, litro, unidad u hora, según corresponda. Para miel, 8 € por 500 g equivale a 16 €/kg (ejemplo ficticio). No mezcles ofertas no equivalentes ni ignores gastos de envío.
+
+### Matriz de comparación comercial
+
+Completa los campos disponibles de tres referencias. Puedes reutilizar las anteriores cuando sean pertinentes; marca N/A o no encontrado si falta información.
+
+| Característica | Referencia 1 | Referencia 2 | Referencia 3 |
+|---|---|---|---|
+| Precio normalizado | | | |
+| Calidad de fotografías | | | |
+| Diseño de la web | | | |
+| Packaging personalizado | | | |
+| Tienda online | | | |
+| Redes sociales | | | |
+| Envíos y condiciones | | | |
+| Historia y origen | | | |
+| Trazabilidad | | | |
+| Puntos fuertes | | | |
+| Posibles carencias por validar | | | |
+
+### Oportunidades de diferenciación
+
+| Idea de mejora | Evidencia que la sugiere | Cómo validarla |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+
+Elige una propuesta prioritaria para tu negocio. Distingue observaciones e hipótesis; no concluyas que una necesidad es general por una sola reseña. Guarda la ficha en tu espacio privado y no publiques ni contactes negocios sin autorización.
+
+**Ampliación opcional:** investigar tres productos en Shopping, tres negocios en Maps y tres webs comerciales (nueve referencias en total, evitando duplicados innecesarios). Esta ampliación se realiza fuera de los 20 minutos o cuando el ritmo del grupo lo permita.
+
+## Práctica D — Define tu oportunidad (resto de la sesión)
+
+Utiliza las fichas B y C para definir cliente, propuesta de valor, canal y objetivo medible. Selecciona una hipótesis que puedas comprobar con clientes potenciales y una primera acción realista.
 
 ## Apoyo con IA (opcional)
 Adjunta únicamente los datos públicos de Trends o una captura sin datos privados y utiliza este prompt:
@@ -56,7 +104,7 @@ Adjunta únicamente los datos públicos de Trends o una captura sin datos privad
 | Oportunidad detectada y evidencia (ficha B) | |
 | Cliente potencial | |
 | Mercado geográfico | |
-| Tres referencias comerciales, fuentes y fechas | |
+| Tres referencias comerciales, fuentes y fechas (ficha C) | |
 | Precios de referencia (si existen) | |
 | Propuesta de diferenciación | |
 | Canal de venta potencial | |
@@ -68,6 +116,8 @@ Adjunta únicamente los datos públicos de Trends o una captura sin datos privad
 - [ ] He registrado filtros, fecha y fuente de los resultados; no confundo interés de búsqueda con ventas.
 - [ ] He guardado una evidencia de la investigación o he documentado por qué no hay datos suficientes.
 - [ ] He contrastado tres referencias comerciales y distinguido hechos de hipótesis.
+- [ ] He comparado precios por unidad equivalente cuando procede y he anotado costes de envío o condiciones.
+- [ ] He investigado reseñas y webs sin generalizar ni guardar datos personales; he planteado tres ideas y priorizado una.
 - [ ] He definido cliente, propuesta de valor, canal y una acción medible.
 - [ ] Archivo o evidencia guardados en mi espacio privado.
 - [ ] No contiene datos personales de terceros ni material sin permiso en evidencias compartidas.
