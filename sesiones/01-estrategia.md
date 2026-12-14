@@ -21,7 +21,7 @@ Probar las herramientas y sus condiciones gratuitas y comerciales antes de impar
 | 35 | Google Trends desde cero: demostración y comparación guiada. |
 | 20 | Google Trends: investigación individual aplicada al proyecto. |
 | 10 | Descanso. |
-| 20 | Contraste de competencia, oferta y precios. |
+| 20 | Investigación de competencia, oferta y precios con Shopping, Maps y Search. |
 | 25 | Interpretación de evidencias, cliente objetivo y propuesta de valor con apoyo opcional de IA. |
 | 10 | Selección de producto, canal y objetivo medible. |
 | **150** | **Total** |
@@ -123,14 +123,113 @@ Ejemplos de sectores:
 - [Búsquedas relacionadas](https://support.google.com/trends/answer/4355000?hl=es)
 - [Exportar y citar los datos](https://support.google.com/trends/answer/4365538?hl=es)
 
+## Bloque práctico 2 — Investigación de la competencia, oferta y precios (20 minutos)
+
+Después de detectar señales de interés con Trends, investigamos qué ofrece el mercado, cómo se presenta la competencia y qué necesidades podrían estar insuficientemente atendidas. Seguimos el caso de la miel artesanal extremeña.
+
+Distribución orientativa: Shopping (7 min), Maps (6 min), Google Search y tiendas online (7 min). Para respetar el tiempo, el docente demuestra las búsquedas y el alumnado registra al menos tres referencias comerciales en total, procurando cubrir las tres herramientas. La investigación ampliada de tres referencias por herramienta es opcional, fuera del bloque o si el grupo avanza con rapidez.
+
+### A. Google Shopping desde cero (7 minutos)
+
+1. Abrir [Google](https://www.google.es/) y escribir **miel artesanal**.
+2. Seleccionar la pestaña **Shopping** o **Productos**, si aparece. Alternativamente, abrir [Google Shopping](https://www.google.com/shopping).
+3. Examinar las fichas: distinguir anuncios o resultados patrocinados, abrir la tienda original y verificar la disponibilidad y el precio publicado.
+4. Explorar los filtros disponibles (precio, marca, vendedor, características) y probar distintas búsquedas, por ejemplo:
+   - miel artesanal 500 g
+   - miel artesanal ecológica
+   - miel extremeña
+   - miel gourmet
+   - pack regalo miel artesanal
+5. Registrar referencias y comparar productos de características semejantes.
+
+| Elemento | Qué observar |
+|---|---|
+| Fotografía y nombre | Calidad visual y palabras utilizadas para presentar el producto. |
+| Precio, cantidad y envío | Precio publicado, peso/unidades, coste de entrega y condiciones. |
+| Packaging | Envase, etiqueta, diseño y presentación. |
+| Valoraciones | Opiniones disponibles, sin asumir que representan a todos los clientes. |
+| Vendedor | Productor, distribuidor, tienda o marketplace. |
+| Diferenciación | Origen, calidad, certificaciones comprobables, personalización o servicio. |
+
+#### Comparación de precios
+
+Calcular el precio por kilogramo para comparar formatos: **precio del producto / peso en kg**. Ejemplo: 8 € por 500 g = 8 / 0,5 = 16 €/kg. Registrar el envío por separado y comparar precios finales para destinos equivalentes cuando sea posible.
+
+| Producto (ejemplo ficticio) | Cantidad neta | Precio | Precio por kg |
+|---|---:|---:|---:|
+| Miel convencional | 1 kg | 9 € | 9 € |
+| Miel artesanal | 500 g | 8 € | 16 € |
+| Miel ecológica | 500 g | 11 € | 22 € |
+| Miel gourmet | 250 g | 9 € | 36 € |
+| Pack de regalo | 600 g | 25 € | 41,67 € |
+
+Estos importes son simulados, no precios actuales. Un pack de regalo incluye elementos adicionales y no es directamente equivalente a un tarro convencional. Un precio superior no garantiza mayor margen, calidad o volumen de ventas. El valor añadido puede provenir del diseño, origen, personalización o experiencia del cliente; habrá que comprobar costes y disposición a pagar.
+
+### B. Google Maps como herramienta de investigación comercial (6 minutos)
+
+1. Abrir [Google Maps](https://maps.google.com/) y escribir **apicultores en Extremadura**.
+2. Probar otras búsquedas según el objetivo: productores de miel en Cáceres, tiendas gourmet en Cáceres, productos extremeños en Trujillo o tiendas de productos artesanales en Madrid.
+3. Abrir una ficha comercial; examinar valoración, número de reseñas, fotos, web, catálogo y respuestas del negocio. Si se amplía la práctica, analizar tres fichas.
+4. Leer reseñas recientes, positivas y negativas. Utilizar las opciones de ordenación disponibles y anotar temas recurrentes, sin copiar nombres, perfiles ni datos personales de los autores.
+5. Identificar oportunidades para competidores, colaboradores o distribuidores, distinguiendo cada perfil.
+
+| Comentario hipotético | Hipótesis de mejora |
+|---|---|
+| No realizan envíos | Explorar venta online y logística. |
+| Me gustaría comprar una caja para regalar | Diseñar packs personalizados. |
+| No encuentro información sobre el origen | Mejorar la información y trazabilidad mediante QR. |
+| El packaging es poco atractivo | Prototipar nuevos envases. |
+| Es difícil contactar | Estudiar un canal de atención como WhatsApp Business. |
+| No tienen tienda online | Investigar venta directa digital. |
+
+Las frases son ejemplos inventados para aprender, no reseñas reales. No generalizar a partir de una sola opinión ni dar por cierta una carencia solo porque no aparece en la ficha. Las reseñas pueden ser sesgadas o no representativas y el listado de Maps no es exhaustivo. No publicar ni incentivar reseñas, ni contactar negocios durante la práctica sin autorización.
+
+### C. Google Search y análisis de tiendas online (7 minutos)
+
+Abrir [Google](https://www.google.es/) y probar consultas como estas. El docente demuestra varios operadores; cada participante elige los más útiles para su actividad.
+
+| Consulta | Objetivo |
+|---|---|
+| miel artesanal | Exploración general. |
+| comprar miel artesanal online | Encontrar vendedores online. |
+| "miel artesanal" "regalo" | Buscar ambas expresiones exactas. |
+| miel artesanal -amazon | Excluir resultados que contengan el término amazon. |
+| site:etsy.com miel artesanal | Explorar páginas indexadas de Etsy. |
+| site:instagram.com miel extremadura | Localizar posibles perfiles comerciales indexados. |
+| miel artesanal filetype:pdf | Buscar catálogos y documentos PDF. |
+| distribuidores productos gourmet España | Localizar posibles compradores profesionales. |
+
+Los operadores acotan resultados indexados; no garantizan cobertura completa. Abrir la fuente original y comprobar fecha, vendedor, oferta y condiciones. No realizar scraping ni copiar imágenes o textos comerciales para reutilizarlos sin permiso.
+
+Analizar cómo presenta su oferta una tienda online y ampliar a tres si hay tiempo. Usar la matriz del [ejercicio](../ejercicios/01-estrategia.md). Comparar fotografía, precio unitario, diseño, packaging, canales de venta, redes sociales, envíos, historia del productor, trazabilidad, fortalezas y posibles carencias. Si un dato no figura, marcarlo como no encontrado y no como inexistente.
+
+### D. Del análisis a la diferenciación
+
+Proponer tres ideas de mejora y priorizar una que se pueda validar con clientes. Relacionarlas con futuras sesiones: catálogo profesional, packaging, etiquetado, fabricación digital y fidelización con QR/NFC. Una hipótesis no equivale a una necesidad demostrada.
+
+| Herramienta | Pregunta empresarial |
+|---|---|
+| Google Trends | ¿Qué busca la gente? |
+| Google Shopping | ¿Qué oferta existe y a qué precios? |
+| Google Maps | ¿Quién compite o colabora conmigo y qué valoran los clientes? |
+| Google Search | ¿Cómo venden y se diferencian los negocios? |
+| IA (bloque posterior) | ¿Cómo interpretar y aprovechar la evidencia? |
+
+Para servicios sin referencias en Shopping, sustituir esa parte por ofertas públicas comparables en buscadores o directorios, registrando las unidades pertinentes (€/hora, €/servicio u otra). No exigir precios que no sean públicos. Si no hay conexión, usar ejemplos previamente preparados, fechados y autorizados.
+
+### Recursos de ayuda
+- [Ayuda de Google Shopping](https://support.google.com/googleshopping/?hl=es)
+- [Ayuda de Google Maps](https://support.google.com/maps/?hl=es)
+- [Acotar búsquedas en Google](https://support.google.com/websearch/answer/2466433?hl=es)
+
 ## Resto de la sesión
-Contrastar la hipótesis con tres referencias comerciales verificables; observar competencia, precios y canales. Con apoyo opcional de IA, definir cliente, propuesta de valor, canal y un objetivo medible. Estos bloques quedan pendientes de desarrollo didáctico detallado.
+Con las evidencias de los dos bloques, utilizar apoyo opcional de IA para definir cliente, propuesta de valor, canal y un objetivo medible. La introducción, el análisis con IA y el cierre estratégico quedan pendientes de desarrollo didáctico detallado.
 
 ## Práctica guiada
 [Ejercicio de la sesión](../ejercicios/01-estrategia.md).
 
 ## Resultado
-Ficha de estrategia comercial y diagnóstico de necesidades digitales, con evidencia de Google Trends, hipótesis contrastable y primera acción. Servirá de punto de partida para la sesión 02 (catálogo).
+Ficha de estrategia comercial y diagnóstico de necesidades digitales, con evidencias de Google Trends y del análisis de competencia, hipótesis contrastable y primera acción. Servirá de punto de partida para la sesión 02 (catálogo).
 
 ## Cierre
 Verificar el entregable, registrar una mejora y conservar copia privada. Compartir únicamente evidencias acordadas para el seguimiento.
