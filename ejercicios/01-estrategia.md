@@ -3,6 +3,61 @@
 ## Reto
 Identificar clientes, demanda potencial, diferenciación y canales adecuados. Utilizar Google Trends desde cero y convertir señales de búsqueda en una hipótesis comercial verificable.
 
+## Práctica 0 — Diagnóstico inicial y preguntas de investigación (30 minutos)
+
+### A. Punto de partida (15 minutos, incluida la bienvenida)
+
+Trabaja con un negocio propio autorizado, un servicio, un artículo de reventa o un caso ficticio. No incluyas datos personales de clientes, registros internos ni cifras confidenciales. Conserva la ficha en privado.
+
+| Campo | Mi punto de partida |
+|---|---|
+| Actividad o idea de negocio | |
+| Perfil (producción propia, reventa, servicio u otro) | |
+| Producto principal | |
+| A quién vendo o me gustaría vender | |
+| Canales que utilizo actualmente | |
+| Dificultad principal | |
+| Qué me gustaría conseguir en las 20 horas | |
+
+**Autodiagnóstico:** 0 = no lo tengo/no sé hacerlo; 1 = básico o irregular; 2 = implantado o autónomo y habitual; N/A = no aplicable. Marca una opción por fila.
+
+| Ámbito | 0 / 1 / 2 / N/A | Qué me gustaría mejorar |
+|---|---|---|
+| Conocimiento de mercado y clientes | | |
+| Catálogo y fotografías | | |
+| Inventario y organización | | |
+| Marketplaces | | |
+| Venta directa | | |
+| Packaging y presentación | | |
+| Fidelización | | |
+| Gestión, costes e indicadores | | |
+
+Puntuación: ___ / ___ (2 × número de ámbitos aplicables; máximo 16). Opcional: porcentaje = puntos / máximo aplicable × 100; no calcular si el máximo es cero. No es una nota ni una comparación con otros negocios. Si trabajas con un caso ficticio, valora tus competencias de forma consistente. Guarda esta ficha para repetirla voluntariamente al finalizar la sesión 08.
+
+Mi necesidad prioritaria: ___
+
+Mi objetivo verificable al finalizar el taller: ___
+
+Ejemplo: disponer de tres fichas de productos con fotografías y descripciones revisadas.
+
+### B. Antes de vender, ¿qué necesito investigar? (15 minutos, incluida la explicación)
+
+Completa las hipótesis iniciales. Todavía no hace falta buscar resultados: las comprobarás en las prácticas A–D.
+
+| Campo | Mi hipótesis inicial |
+|---|---|
+| Producto y formato | |
+| Cliente potencial y necesidad | |
+| Dos alternativas o competidores por investigar | |
+| Posible diferenciación | |
+| Canal comercial que quiero explorar y por qué | |
+| Tres términos de búsqueda comparables | |
+| Pregunta que quiero resolver con datos | |
+
+Distingue dato, interpretación e hipótesis. Ejemplo ficticio: una tienda ofrece un tarro de 500 g por 8 € (observación simulada); podría tener posicionamiento prémium (interpretación); un cliente pagaría más por un pack (hipótesis pendiente de validar). Indica en qué parte de la ficha has escrito hipótesis, no hechos comprobados.
+
+No es necesario abrir cuentas comerciales, contactar clientes ni efectuar pagos.
+
 ## Práctica A — Aprende con un caso guiado (35 minutos)
 
 Entra en [Google Trends](https://trends.google.es/) y abre Explorar. No utilices una comparación ya preparada: constrúyela tú.
@@ -205,6 +260,7 @@ Completa la ficha final. Selecciona una hipótesis comprobable, una mejora tecno
 | Campo | Resultado |
 |---|---|
 | Negocio y producto elegido | |
+| Diagnóstico inicial y objetivo del taller (práctica 0) | |
 | Tendencia y oportunidad detectada (ficha B) | |
 | Necesidad o problema por validar | |
 | Cliente potencial | |
@@ -221,6 +277,7 @@ Completa la ficha final. Selecciona una hipótesis comprobable, una mejora tecno
 | Primera acción, indicador y plazo | |
 
 ## Comprobación
+- [ ] He completado el diagnóstico inicial, elegido un producto y formulado una pregunta de investigación y un objetivo verificable.
 - [ ] He creado la comparación de Google Trends desde cero y puedo explicar la escala 0–100.
 - [ ] He registrado filtros, fecha y fuente de los resultados; no confundo interés de búsqueda con ventas.
 - [ ] He guardado una evidencia de la investigación o he documentado por qué no hay datos suficientes.
