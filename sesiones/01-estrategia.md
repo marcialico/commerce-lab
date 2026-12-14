@@ -8,7 +8,7 @@ Identificar clientes, demanda potencial, diferenciación y canales adecuados a p
 ## Herramientas candidatas
 - [Google Trends](https://trends.google.es/): herramienta central de investigación de tendencias, de acceso gratuito.
 - Google Search, Google Shopping y Google Maps: contraste de competencia, oferta y precios.
-- ChatGPT y Perplexity: apoyo opcional al análisis. Gemini y Claude quedan como alternativas.
+- ChatGPT y Perplexity: apoyo opcional al análisis. NotebookLM es una ampliación opcional; Gemini y Claude quedan como alternativas.
 
 ## Preparación docente
 Probar las herramientas y sus condiciones gratuitas y comerciales antes de impartir la sesión. Preparar un navegador, ejemplos ficticios, alternativa sin cuenta de pago y una hoja o plantilla para registrar resultados. Evitar datos privados en servicios de IA. No exigir compras, publicaciones ni pagos reales. Si no hay conexión, utilizar un CSV de ejemplo previamente descargado, fechado y atribuido a Google Trends.
@@ -222,14 +222,121 @@ Para servicios sin referencias en Shopping, sustituir esa parte por ofertas púb
 - [Ayuda de Google Maps](https://support.google.com/maps/?hl=es)
 - [Acotar búsquedas en Google](https://support.google.com/websearch/answer/2466433?hl=es)
 
-## Resto de la sesión
-Con las evidencias de los dos bloques, utilizar apoyo opcional de IA para definir cliente, propuesta de valor, canal y un objetivo medible. La introducción, el análisis con IA y el cierre estratégico quedan pendientes de desarrollo didáctico detallado.
+## Bloque práctico 3 — Inteligencia artificial aplicada a la investigación comercial (25 minutos)
+
+Convertir los datos recopilados en los bloques 1 y 2 en hipótesis, prioridades y acciones comerciales. La IA ayuda a interpretar y estructurar información; no sustituye la comprobación de fuentes ni las decisiones del negocio.
+
+| Herramienta | Uso |
+|---|---|
+| [ChatGPT](https://chatgpt.com/) | Interpretación de datos, gráficas y estrategia. |
+| [Perplexity](https://www.perplexity.ai/) | Investigación web con fuentes consultables. |
+| [NotebookLM](https://notebooklm.google.com/) | Cuaderno documental opcional para ampliar la investigación. |
+
+La práctica no exige suscripciones. El docente comprobará antes de impartir los límites, condiciones y funciones disponibles de las cuentas gratuitas. Si no hay acceso a IA, realizar el mismo análisis con la gráfica de Trends, las fichas y las fuentes públicas, de forma manual o mediante una demostración docente. No adjuntar datos personales, confidenciales, registros internos, facturación ni credenciales; usar datos públicos, anonimizados o ficticios.
+
+### A. Analizar Google Trends con ChatGPT (8 minutos)
+
+1. Recuperar el CSV exportado en el bloque 1. Los nombres pueden variar (por ejemplo, multiTimeline.csv para el histórico, geoMap.csv para regiones y relatedQueries.csv para consultas). Empezar por el histórico de una única comparación.
+2. Entrar en ChatGPT, abrir una conversación y adjuntar el archivo mediante el control de archivos, si está disponible. Si no permite adjuntar, pegar una pequeña tabla representativa con encabezados y filtros, o usar una captura. No afirmar tendencias de todo el periodo a partir de una muestra incompleta.
+3. Copiar el prompt 01, disponible en el [ejercicio](../ejercicios/01-estrategia.md), y adaptar el contexto al negocio.
+4. Revisar la respuesta: cotejar al menos dos valores o fechas con la fuente original, verificar la gráfica y corregir interpretaciones dudosas.
+
+Preguntas de seguimiento:
+| Pregunta | Finalidad |
+|---|---|
+| ¿Qué patrones se repiten cada año? | Estacionalidad. |
+| ¿Qué productos presentan mayor crecimiento reciente y cómo lo calculaste? | Tendencias emergentes. |
+| ¿Puedes generar una gráfica individual por producto manteniendo una escala comparable? | Comprensión de datos. |
+| ¿Cuándo podría preparar una campaña de Navidad? | Planificación a contrastar. |
+| ¿Qué limitaciones tienen los datos? | Evitar falsas conclusiones. |
+| ¿Qué información adicional debería investigar? | Mejorar la evidencia. |
+
+### B. Investigación de mercados con Perplexity (7 minutos)
+
+1. Abrir Perplexity y utilizar su buscador conversacional en la modalidad disponible sin suscripción obligatoria.
+2. Copiar el prompt 02 del ejercicio. El docente demuestra el caso de la miel artesanal; el alumnado sustituye producto y territorio.
+3. Abrir al menos dos referencias relevantes y verificar autor, fecha, periodo de los datos, ámbito geográfico y si la fuente respalda de verdad la afirmación. Una cita generada por IA no garantiza exactitud.
+4. Registrar los hechos confirmados en la ficha; marcar como pendiente o descartar lo que no se pueda comprobar. Si no hay acceso a Perplexity, buscar manualmente en las fuentes originales.
+
+Fuentes de partida según el sector:
+| Fuente | Utilidad |
+|---|---|
+| [INE](https://www.ine.es/) | Estadísticas económicas y demográficas. |
+| [Eurostat](https://ec.europa.eu/eurostat/) | Estadísticas europeas. |
+| [Ministerio de Agricultura](https://www.mapa.gob.es/) | Consumo alimentario y estadísticas sectoriales. |
+| [ICEX](https://www.icex.es/) | Mercados internacionales y exportación. |
+| [DataComex](https://datacomex.comercio.es/) | Comercio exterior. |
+| [datos.gob.es](https://datos.gob.es/) | Datos abiertos públicos. |
+
+Distinguir los datos generales del sector de los específicos del producto artesanal. No confundir importaciones, producción, búsquedas y ventas minoristas. Las fuentes se eligen según pertinencia, no es obligatorio consultar todas.
+
+### C. Construir un asistente de estrategia comercial con ChatGPT (10 minutos)
+
+1. Volver a la conversación de análisis de Trends. No hace falta crear un GPT personalizado ni contratar ninguna función.
+2. Incorporar las conclusiones de las fichas B y C y los hechos contrastados de Perplexity, con sus fuentes.
+3. Copiar el prompt 03 del ejercicio y completar el contexto con información pública o ficticia.
+4. Revisar la propuesta de la IA: diagnóstico digital, DAFO, perfiles hipotéticos de clientes, oportunidades, diferenciación, propuesta de valor, canales, packaging, tecnologías útiles y plan de 30 días. Corregir cualquier dato no respaldado.
+5. Priorizar una oportunidad y una acción concreta. En los 10 minutos se busca un primer borrador; el análisis completo puede refinarse después.
+
+#### DAFO: de la observación a la acción
+
+Las fortalezas y debilidades son factores internos; las oportunidades y amenazas son factores externos. Ejemplo ficticio de un productor de miel:
+
+| Fortalezas | Debilidades |
+|---|---|
+| Producción artesanal e identidad territorial. | Escasa presencia digital. |
+| Contacto directo con el productor. | Packaging poco desarrollado y recursos limitados. |
+
+| Oportunidades | Amenazas |
+|---|---|
+| Potencial interés por venta directa, regalos y trazabilidad (por validar). | Competencia de grandes distribuidores y presión de precios. |
+| Posibles nuevos mercados geográficos (por validar). | Incremento de costes logísticos. |
+
+Cada participante corrige su DAFO con evidencia propia; no copia las hipótesis del ejemplo como hechos.
+
+| Necesidad u oportunidad | Acción formativa | Sesión |
+|---|---|---|
+| Fotografías poco profesionales | Crear catálogo. | 02 |
+| Gestión manual | Digitalizar inventario. | 03 |
+| Pocos canales comerciales | Explorar marketplaces. | 04 |
+| Ausencia de venta online | Investigar venta directa. | 05 |
+| Packaging poco atractivo | Prototipar diseños. | 06 |
+| Escasa fidelización | Explorar QR/NFC si aportan valor. | 07 |
+| Desconocimiento de resultados | Establecer indicadores. | 08 |
+
+### D. Ampliación opcional — NotebookLM (fuera de los 25 minutos)
+
+Crear un cuaderno llamado Investigación de mercado — Mi negocio. Añadir informes y páginas públicas pertinentes, respetando permisos y condiciones de uso. Preguntar qué oportunidades se desprenden de esas fuentes, verificar referencias y guardar un resumen. No añadir información interna ni datos personales. Si alguna fuente no se puede importar, utilizar otra autorizada o consultar la original manualmente.
+
+### Recursos de ayuda
+- [Análisis de datos en ChatGPT](https://help.openai.com/es-es/articles/8437071-data-analysis-with-chatgpt)
+- [Perplexity](https://www.perplexity.ai/)
+- [Ayuda de NotebookLM](https://support.google.com/notebooklm/)
+
+## Bloque práctico 4 — Define tu oportunidad comercial (10 minutos)
+
+Completar la ficha final del ejercicio utilizando las evidencias de los tres bloques. Elegir producto, cliente hipotético, mercado, necesidad, propuesta de valor, diferenciación, canal, mejora tecnológica y una primera acción con plazo e indicador. Ejemplo ficticio: preguntar a cinco potenciales clientes si les interesaría un pack de regalo, en dos semanas, y registrar cuántos manifiestan interés (sin guardar datos personales). No exige efectuar ventas ni contactar durante la sesión. Guardar la ficha privada y utilizarla en la sesión 02.
+
+## Metodología de investigación
+
+| Fase | Herramienta | Resultado |
+|---|---|---|
+| Descubrir | Trends | Señales de interés. |
+| Comparar | Shopping | Oferta y precios. |
+| Observar | Maps | Competencia y necesidades hipotéticas. |
+| Investigar | Search | Referencias comerciales. |
+| Contrastar | Perplexity o búsqueda manual | Evidencia verificada. |
+| Analizar y diseñar | ChatGPT o análisis manual | Estrategia inicial. |
+| Documentar (opcional) | NotebookLM | Cuaderno de fuentes. |
+| Actuar | COMMERCE LAB | Primera acción medible. |
+
+La presentación y el diagnóstico inicial todavía requieren desarrollo docente detallado. Los tiempos de las prácticas se comprobarán durante el pilotaje.
 
 ## Práctica guiada
 [Ejercicio de la sesión](../ejercicios/01-estrategia.md).
 
 ## Resultado
-Ficha de estrategia comercial y diagnóstico de necesidades digitales, con evidencias de Google Trends y del análisis de competencia, hipótesis contrastable y primera acción. Servirá de punto de partida para la sesión 02 (catálogo).
+Ficha de estrategia comercial y diagnóstico de necesidades digitales, con evidencias de Google Trends, análisis de competencia, fuentes contrastadas, DAFO inicial, hipótesis contrastable y primera acción. Servirá de punto de partida para la sesión 02 (catálogo).
 
 ## Cierre
 Verificar el entregable, registrar una mejora y conservar copia privada. Compartir únicamente evidencias acordadas para el seguimiento.
