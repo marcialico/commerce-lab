@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## [0.2.3] — 2026-12-14
+- Sesión 01: bloque de IA aplicada a la investigación comercial (25 minutos), análisis de CSV de Trends con ChatGPT, investigación con Perplexity y contraste de fuentes oficiales, DAFO y estrategia comercial con plan de 30 días.
+- Tres prompts reutilizables, fichas de verificación, alternativa manual sin IA y ampliación opcional con NotebookLM.
+- Cierre estratégico de 10 minutos y ficha final conectada con la sesión 02. Se conservan 150 minutos por sesión y 20 horas totales.
+- Pendientes: desarrollo detallado de la presentación y diagnóstico inicial, comprobación de funciones y límites de herramientas antes de impartir y pilotaje de los tiempos con participantes.
+
 ## [0.2.2] — 2026-12-14
 - Sesión 01: segundo bloque práctico de investigación de competencia, oferta y precios con Google Shopping, Maps y Search; tutorial desde cero, operadores de búsqueda y comparación de precios unitarios.
 - Ejercicio con matriz comercial, análisis de reseñas, fuentes y tres hipótesis de diferenciación; ampliación opcional a nueve referencias.
