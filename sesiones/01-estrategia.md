@@ -26,6 +26,77 @@ Probar las herramientas y sus condiciones gratuitas y comerciales antes de impar
 | 10 | Selección de producto, canal y objetivo medible. |
 | **150** | **Total** |
 
+## Bloque inicial — Presentación y diagnóstico digital (15 minutos)
+
+### 1. Bienvenida y propósito (3 minutos)
+
+Presentar COMMERCE LAB — Laboratorio de Comercio Digital del Circular FAB de Logrosán: **Digitaliza, vende y haz crecer tu negocio.** El objetivo de las ocho sesiones es desarrollar un proyecto comercial propio o simulado, desde la investigación del mercado hasta el catálogo, la gestión, los canales de venta, la fabricación digital, la fidelización y la evaluación de resultados. No se necesita tener una tienda online, una empresa constituida ni experiencia con IA. Se trabajará con herramientas accesibles y alternativas sin suscripción obligatoria.
+
+Pregunta de apertura: **¿Qué te gustaría mejorar de tu negocio o de tu idea durante estas 20 horas?** Escuchar dos o tres respuestas sin exigir información privada.
+
+### 2. Presentación de participantes y elección del caso (4 minutos)
+
+Cada persona anota en la ficha inicial qué vende o querría vender, a quién y cuál es su dificultad principal. Pedir una presentación de unos 30 segundos a varias personas, o trabajar por parejas si el grupo es grande. Quienes no tengan negocio pueden elegir un caso ficticio o un artículo de segunda mano; no es necesario publicar anuncios ni realizar ventas.
+
+Ejemplos: miel artesanal (producción propia), acuarelas (arte), bicicleta usada (economía circular/reventa), servicio de reparación (servicios). Elegir un producto principal que pueda mantenerse durante todo el taller; se podrá ajustar al terminar la sesión.
+
+### 3. Autodiagnóstico de madurez digital (6 minutos)
+
+Completar la [ficha de diagnóstico del ejercicio](../ejercicios/01-estrategia.md). Explicar la escala: 0 = aún no lo tengo o no sé hacerlo; 1 = lo hago de manera básica o irregular; 2 = lo tengo implantado o sé hacerlo de forma autónoma y habitual. N/A = no aplicable. Evaluar ocho ámbitos:
+
+| Ámbito | Pregunta orientativa | Sesión relacionada |
+|---|---|---:|
+| Mercado y clientes | ¿Sé quién compra y qué alternativas existen? | 01 |
+| Catálogo y fotografías | ¿Tengo fichas completas, claras y reutilizables? | 02 |
+| Inventario y organización | ¿Registro productos, disponibilidad y movimientos? | 03 |
+| Marketplaces | ¿Conozco y utilizo plataformas adecuadas cuando procede? | 04 |
+| Venta directa | ¿Tengo un canal claro para que me encuentren y compren o contacten? | 05 |
+| Packaging y presentación | ¿Presento y entrego mis productos de forma adecuada? | 06 |
+| Fidelización | ¿Tengo una forma de mantener la relación con mis clientes? | 07 |
+| Gestión y resultados | ¿Mido indicadores, costes y resultados? | 08 |
+
+Sumar las puntuaciones de los ámbitos aplicables (máximo 16 si se responden los ocho). Si se quiere obtener un porcentaje orientativo: puntos / (2 × número de ámbitos aplicables) × 100. Si no hay ninguno aplicable, no calcular. Es una autoevaluación formativa, no una certificación ni una calificación; no se utiliza para comparar negocios. Una puntuación baja identifica áreas para aprender, no la calidad del negocio. En casos ficticios se puede valorar lo que la persona sabe hacer; mantener el mismo criterio al repetir la ficha.
+
+### 4. Prioridad personal y organización (2 minutos)
+
+Elegir una necesidad prioritaria y una expectativa verificable para el final del taller. Ejemplo: pasar de no tener catálogo a disponer de tres fichas completas y reutilizables. Guardar la ficha inicial en un espacio privado para compararla voluntariamente al finalizar la sesión 08 con los mismos criterios. El docente puede ofrecer ayuda diferenciada según las necesidades del grupo, sin publicar fichas ni puntuaciones individuales.
+
+## Bloque introductorio — Investigación de mercados y canales de venta (15 minutos)
+
+### 1. Qué investigamos antes de vender (5 minutos)
+
+Plantear una decisión sencilla: un productor de miel quiere ampliar su negocio. ¿Debería vender tarros de 500 g, cajas de regalo o ambos? Antes de invertir, necesitamos distinguir seis cuestiones:
+
+| Concepto | Pregunta | Ejemplo ficticio |
+|---|---|---|
+| Producto | ¿Qué ofrezco y en qué formato? | Tarro de miel de 500 g. |
+| Cliente objetivo | ¿Quién podría comprar y por qué? | Persona que busca un regalo local. |
+| Necesidad | ¿Qué problema o deseo intento resolver? | Encontrar un regalo con identidad territorial. |
+| Demanda potencial | ¿Hay indicios de interés? | Búsquedas, consultas o pedidos observados; aún por comprobar. |
+| Competencia | ¿Qué alternativas tiene el cliente? | Otras tiendas, productores o regalos. |
+| Propuesta de valor | ¿Por qué elegiría mi oferta? | Presentación cuidada y origen verificable. |
+
+Diferenciar **dato observado** (una tienda publica un precio), **interpretación** (parece posicionarse como prémium) e **hipótesis** (los clientes pagarían más por un pack). La hipótesis requiere comprobarse con datos o clientes. Una búsqueda no es una venta, una reseña no representa a todo el mercado y el precio publicado no equivale al margen.
+
+### 2. Cómo llega el producto al cliente (5 minutos)
+
+Explicar el recorrido: descubrimiento → consulta y comparación → pedido o contacto → entrega → posventa. Un mismo negocio puede combinar varios canales.
+
+| Canal | Ejemplo | Ventaja potencial | Aspecto a comprobar |
+|---|---|---|---|
+| Comercio local | Tienda, feria o venta directa presencial. | Cercanía y confianza. | Alcance geográfico, horarios y costes. |
+| Marketplace | Plataforma con vendedores y compradores. | Acceso a público existente. | Comisiones, elegibilidad, competencia y reglas. |
+| Redes sociales | Publicaciones y contenido comercial. | Visibilidad y relación con el cliente. | Alcance, tiempo de gestión y cómo se cierra el pedido. |
+| Venta directa digital | Web propia, catálogo o mensajería comercial. | Mayor control de la relación. | Captación, atención, pagos, envíos y obligaciones aplicables. |
+
+No hay un canal universalmente mejor. Diferenciar visibilidad de venta: una red social puede atraer clientes y derivarlos a otro canal. Para negocios de servicios, el objetivo puede ser una solicitud de presupuesto o reserva en lugar de un pedido de producto.
+
+### 3. Miniejercicio: convierte una idea en preguntas de investigación (5 minutos)
+
+Cada participante elige su producto y completa la segunda parte de la ficha inicial: cliente hipotético, necesidad, dos alternativas o competidores, diferenciación provisional, canal que quiere investigar y tres términos de búsqueda comparables. Ejemplo de miel: miel artesanal, miel de romero, miel de flores. Formular una pregunta comprobable, como «¿El interés por los regalos de miel aumenta en determinadas épocas?». No responder todavía con IA: el siguiente bloque comienza por Google Trends.
+
+Cerrar recordando la secuencia del día: primero detectar señales de interés, después observar oferta y competencia, contrastar fuentes, interpretar con o sin IA y elegir una acción.
+
 ## Bloque práctico 1 — Google Trends desde cero (55 minutos)
 
 Google Trends muestra cómo cambia el interés relativo de búsqueda por productos, servicios o conceptos. Ayuda a detectar estacionalidad, diferencias geográficas y nuevas hipótesis comerciales. No mide ventas, ingresos, número de clientes ni rentabilidad.
@@ -330,13 +401,13 @@ Completar la ficha final del ejercicio utilizando las evidencias de los tres blo
 | Documentar (opcional) | NotebookLM | Cuaderno de fuentes. |
 | Actuar | COMMERCE LAB | Primera acción medible. |
 
-La presentación y el diagnóstico inicial todavía requieren desarrollo docente detallado. Los tiempos de las prácticas se comprobarán durante el pilotaje.
+La sesión está desarrollada documentalmente. Los tiempos, la accesibilidad y la disponibilidad de las herramientas se comprobarán antes de impartir y durante el pilotaje.
 
 ## Práctica guiada
 [Ejercicio de la sesión](../ejercicios/01-estrategia.md).
 
 ## Resultado
-Ficha de estrategia comercial y diagnóstico de necesidades digitales, con evidencias de Google Trends, análisis de competencia, fuentes contrastadas, DAFO inicial, hipótesis contrastable y primera acción. Servirá de punto de partida para la sesión 02 (catálogo).
+Ficha de diagnóstico digital inicial y estrategia comercial, con evidencias de Google Trends, análisis de competencia, fuentes contrastadas, DAFO inicial, hipótesis contrastable y primera acción. Servirá de punto de partida para la sesión 02 (catálogo).
 
 ## Cierre
-Verificar el entregable, registrar una mejora y conservar copia privada. Compartir únicamente evidencias acordadas para el seguimiento.
+Verificar el entregable, registrar una mejora y conservar copia privada. Vincular el diagnóstico inicial con una prioridad de la ficha final y recordar que se podrá repetir al finalizar la sesión 08. Compartir únicamente evidencias acordadas para el seguimiento.
