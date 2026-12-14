@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## [0.2.2] — 2026-12-14
+- Sesión 01: segundo bloque práctico de investigación de competencia, oferta y precios con Google Shopping, Maps y Search; tutorial desde cero, operadores de búsqueda y comparación de precios unitarios.
+- Ejercicio con matriz comercial, análisis de reseñas, fuentes y tres hipótesis de diferenciación; ampliación opcional a nueve referencias.
+- Se mantiene el bloque de 20 minutos y la sesión de 150 minutos; mínimo de tres referencias totales para adecuar la práctica al tiempo disponible. Pendiente de pilotaje con participantes y de desarrollo detallado del bloque de IA.
+
 ## [0.2.1] — 2026-12-14
 - Sesión 01: tutorial de Google Trends desde cero, comparación guiada, análisis temporal y geográfico, consultas relacionadas y exportación de evidencias.
 - Ejercicio individual aplicado al negocio, ficha de oportunidad y criterios de evaluación; interpretación prudente de los índices y contraste comercial.
