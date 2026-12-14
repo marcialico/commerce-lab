@@ -87,28 +87,137 @@ Elige una propuesta prioritaria para tu negocio. Distingue observaciones e hipó
 
 **Ampliación opcional:** investigar tres productos en Shopping, tres negocios en Maps y tres webs comerciales (nueve referencias en total, evitando duplicados innecesarios). Esta ampliación se realiza fuera de los 20 minutos o cuando el ritmo del grupo lo permita.
 
-## Práctica D — Define tu oportunidad (resto de la sesión)
+## Práctica D — Analiza las evidencias y diseña tu estrategia (25 minutos)
 
-Utiliza las fichas B y C para definir cliente, propuesta de valor, canal y objetivo medible. Selecciona una hipótesis que puedas comprobar con clientes potenciales y una primera acción realista.
+Usa los resultados de B y C. La IA es opcional: si no puedes o no deseas utilizarla, responde las mismas preguntas manualmente. Utiliza solo información pública, ficticia o debidamente anonimizada; nunca datos de clientes, facturación ni información confidencial.
 
-## Apoyo con IA (opcional)
-Adjunta únicamente los datos públicos de Trends o una captura sin datos privados y utiliza este prompt:
+### D1. ChatGPT: analiza el histórico de Trends (8 minutos)
 
-> Actúa como especialista en investigación de mercados para pequeños comercios. Mi negocio es [descripción], mis productos son [productos] y mi mercado actual es [mercado]. Analiza los datos de Google Trends y las referencias comerciales que te facilito. Identifica tendencias, estacionalidad, posibles mercados y oportunidades de diferenciación. Propón un cliente objetivo, un canal de venta y acciones económicas y comprobables. Separa datos observados, interpretaciones e hipótesis. No inventes ventas, costes, volúmenes de búsqueda ni rentabilidad. Si faltan datos, indícalo.
+Abre [ChatGPT](https://chatgpt.com/), adjunta el CSV público o utiliza una tabla o captura sin datos privados. Copia el prompt y adapta el contexto.
+
+#### Prompt 01 — Análisis de tendencias comerciales
+
+> Actúa como especialista en investigación de mercados y desarrollo de pequeños negocios.
+> 
+> Te adjunto un CSV de Google Trends con el interés de búsqueda de varios productos. Soy un pequeño comerciante de Extremadura interesado en identificar oportunidades comerciales.
+> 
+> Comprueba primero que puedes leer el archivo: indica periodo, región, términos, frecuencia temporal y datos ausentes o valores especiales como <1. Si no puedes leerlo, pide una tabla o captura y limita las conclusiones a lo que se vea.
+> 
+> 1. Identifica los productos con mayor interés relativo en esta comparación.
+> 2. Examina tendencias crecientes o decrecientes, explicando cómo las comparas.
+> 3. Detecta posibles patrones de estacionalidad y comprueba si se repiten.
+> 4. Identifica meses en los que podría interesar preparar campañas.
+> 5. Genera una gráfica comparativa, si tienes capacidad para ello.
+> 6. Propón cinco posibles oportunidades comerciales basadas en los resultados.
+> 7. Recomienda cómo comprobarlas antes de invertir dinero.
+> 
+> Usa lenguaje sencillo, tablas y gráficas cuando sea necesario. Distingue datos observados, interpretaciones e hipótesis. Google Trends mide interés relativo, no ventas reales. No inventes cifras ni información ausente ni compares índices de gráficos independientes como si tuvieran la misma escala.
+
+Comprueba dos datos frente a la gráfica original. Formula al menos una pregunta de seguimiento, por ejemplo sobre estacionalidad o limitaciones.
+
+| Observación de la IA o del análisis manual | Evidencia / fecha | ¿Verificada? |
+|---|---|---|
+| | | |
+| | | |
+
+### D2. Perplexity: investigación con fuentes (7 minutos)
+
+Entra en [Perplexity](https://www.perplexity.ai/) y adapta este prompt a tu actividad. Puedes utilizar también el buscador y las fuentes oficiales directamente.
+
+#### Prompt 02 — Investigación de mercados con fuentes
+
+> Realiza una investigación de mercado sobre la comercialización de miel artesanal en España, especialmente para pequeños productores de Extremadura. Si trabajo con otro sector, sustituiré el producto y territorio.
+> 
+> Investiga evolución del consumo y comercialización, tendencias sectoriales, perfil de consumidores, productos y formatos, competencia nacional, precios de referencia comparables, canales de venta online, posibilidades de diferenciación y oportunidades en otros países europeos.
+> 
+> Prioriza estadísticas públicas, fuentes oficiales, asociaciones sectoriales y referencias comerciales verificables. Indica fecha, territorio, unidad y enlace directo de cada dato relevante. Distingue datos del sector general de los específicos de la miel artesanal. No extrapoles cifras sin justificarlo.
+> 
+> Diferencia hechos comprobados, estimaciones e hipótesis. No inventes estadísticas ni precios. Si no puedes verificar información, indícalo. Finaliza con cinco oportunidades realistas para un pequeño productor extremeño y qué habría que comprobar para validarlas.
+
+Abre al menos dos referencias. Comprueba que realmente sustentan los datos; si no puedes verificar algo, déjalo pendiente.
+
+| Afirmación | Fuente y enlace | Fecha / periodo y ámbito | Confirmada o pendiente |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+### D3. ChatGPT: estrategia comercial (10 minutos)
+
+Regresa a tu conversación de ChatGPT y reúne las fichas B, C y D2. Copia y completa el prompt. No necesitas crear un GPT personalizado.
+
+#### Prompt 03 — Asistente estratégico comercial
+
+> Actúa como asistente especializado en comercio digital, marketing, transformación digital y desarrollo de pequeños negocios.
+> 
+> Estoy participando en COMMERCE LAB del Circular FAB de Logrosán.
+> 
+> ## Información sobre mi negocio
+> - Descripción del negocio: [completar con información pública o ficticia]
+> - Productos o servicios: [completar]
+> - Mercado y ubicación general: [completar]
+> - Clientes actuales (perfiles generales, sin datos personales): [completar]
+> - Canales de venta actuales: [completar]
+> - Recursos y presupuesto orientativo no confidencial: [completar]
+> 
+> ## Investigación realizada
+> - Google Trends: [CSV público o conclusiones con filtros y fecha]
+> - Google Shopping: [productos, precios, unidades, envíos y fuentes]
+> - Google Maps: [observaciones agregadas, sin datos personales]
+> - Competidores y webs: [conclusiones, enlaces y fechas]
+> - Perplexity o investigación manual: [solo datos contrastados y fuentes]
+> 
+> ## Objetivos
+> A partir de esta información, desarrolla:
+> 1. Diagnóstico comercial y digital.
+> 2. Análisis DAFO (factores internos y externos).
+> 3. Tres perfiles hipotéticos de clientes potenciales.
+> 4. Cinco posibles oportunidades comerciales.
+> 5. Tres propuestas de diferenciación.
+> 6. Una propuesta de valor concreta.
+> 7. Recomendación de canales de venta.
+> 8. Posibilidades de mejorar packaging y presentación.
+> 9. Posibilidades de utilizar QR, NFC, fabricación digital e IA cuando aporten valor.
+> 10. Plan de acción para los próximos 30 días: acciones, plazos, indicadores y coste aproximado solo si hay base suficiente.
+> 
+> Prioriza actuaciones económicas, sencillas y realistas. Justifica cada recomendación con la evidencia facilitada. No inventes datos, precios, características, demanda ni resultados económicos. Señala hipótesis, incertidumbres y cómo validarlas antes de invertir. Ordena recomendaciones por impacto potencial, coste y dificultad, explicando el criterio.
+
+Revisa el borrador y corrige errores. Completa con tus palabras un DAFO inicial. Fortalezas/debilidades son internas; oportunidades/amenazas, externas.
+
+| Factor | Observación propia | Evidencia o hipótesis |
+|---|---|---|
+| Fortaleza | | |
+| Debilidad | | |
+| Oportunidad | | |
+| Amenaza | | |
+
+Escoge la propuesta más realista y conserva el plan inicial de 30 días en tu espacio privado. El refinamiento del análisis completo es opcional fuera del aula.
+
+### Ampliación opcional — NotebookLM
+
+Crea un cuaderno de investigación en [NotebookLM](https://notebooklm.google.com/), añade fuentes públicas autorizadas, pregunta por oportunidades y verifica las referencias. No es requisito para completar la sesión.
+
+## Práctica E — Define tu oportunidad (10 minutos)
+
+Completa la ficha final. Selecciona una hipótesis comprobable, una mejora tecnológica si procede y una primera acción con indicador y plazo. La ficha se utilizará como base para el catálogo en la sesión 02.
 
 ## Entregable — Ficha de estrategia comercial y diagnóstico digital
 
 | Campo | Resultado |
 |---|---|
 | Negocio y producto elegido | |
-| Oportunidad detectada y evidencia (ficha B) | |
+| Tendencia y oportunidad detectada (ficha B) | |
+| Necesidad o problema por validar | |
 | Cliente potencial | |
 | Mercado geográfico | |
 | Tres referencias comerciales, fuentes y fechas (ficha C) | |
 | Precios de referencia (si existen) | |
+| Fuentes contrastadas (ficha D2) | |
+| DAFO inicial (ficha D3) | |
+| Propuesta de valor | |
 | Propuesta de diferenciación | |
 | Canal de venta potencial | |
-| Necesidad digital prioritaria | |
+| Necesidad digital prioritaria y posible mejora tecnológica | |
+| Prioridad del plan de 30 días | |
 | Primera acción, indicador y plazo | |
 
 ## Comprobación
@@ -118,6 +227,8 @@ Adjunta únicamente los datos públicos de Trends o una captura sin datos privad
 - [ ] He contrastado tres referencias comerciales y distinguido hechos de hipótesis.
 - [ ] He comparado precios por unidad equivalente cuando procede y he anotado costes de envío o condiciones.
 - [ ] He investigado reseñas y webs sin generalizar ni guardar datos personales; he planteado tres ideas y priorizado una.
+- [ ] He comprobado al menos dos datos de Trends y dos fuentes externas, con IA o de forma manual.
+- [ ] He revisado mi DAFO y estrategia, distinguiendo hipótesis de hechos y sin facilitar datos privados a la IA.
 - [ ] He definido cliente, propuesta de valor, canal y una acción medible.
 - [ ] Archivo o evidencia guardados en mi espacio privado.
 - [ ] No contiene datos personales de terceros ni material sin permiso en evidencias compartidas.
