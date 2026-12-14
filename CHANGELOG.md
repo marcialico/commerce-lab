@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## [0.2.1] — 2026-12-14
+- Sesión 01: tutorial de Google Trends desde cero, comparación guiada, análisis temporal y geográfico, consultas relacionadas y exportación de evidencias.
+- Ejercicio individual aplicado al negocio, ficha de oportunidad y criterios de evaluación; interpretación prudente de los índices y contraste comercial.
+- Agenda de 150 minutos reajustada; se mantienen ocho sesiones y 20 horas. Los restantes bloques de la sesión 01 quedan pendientes de desarrollo detallado.
+- Primera prueba individual del procedimiento realizada por el docente; pendiente de pilotaje con participantes.
+
 ## [0.2.0] — 2026-12-11
 - Nueva identidad: COMMERCE LAB — Laboratorio de Comercio Digital. Digitaliza, vende y haz crecer tu negocio.
 - Ocho sesiones de 150 minutos (20 horas), con guías y ejercicios revisados.
