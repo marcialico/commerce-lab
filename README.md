@@ -2,7 +2,7 @@
 ## Laboratorio de Comercio Digital
 **Digitaliza, vende y haz crecer tu negocio.**
 
-Circular FAB de Logrosán · Programa formativo v0.2.3
+Circular FAB de Logrosán · Programa formativo v0.2.4
 
 Taller práctico de iniciación para empresas, pequeños comercios, autónomos, artesanos y personas emprendedoras con conocimientos digitales básicos. Combina comercio digital, gestión comercial, fabricación digital y fidelización, con IA como recurso transversal.
 
