@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## [0.2.5] — 2026-12-15
+- Sesión 02: desarrollo de los dos primeros bloques (55 minutos): anatomía de fichas comerciales fiables, identificadores SKU y organización del catálogo maestro portable; fotografía de producto con móvil, luz indirecta y materiales sencillos.
+- Ejercicio con ficha base, tres referencias, cinco tipos de tomas, organización de originales y criterios de revisión; adaptaciones a artesanía, arte, reventa y servicios.
+- Se conserva el esquema CSV existente para mantener compatibilidad; ampliación y mapeo se abordarán en el bloque final. Quedan pendientes los tutoriales de edición, IA y exportación y el pilotaje. Duración total sin cambios.
+
 ## [0.2.4] — 2026-12-14
 - Sesión 01: bienvenida, elección del caso, diagnóstico digital inicial de ocho ámbitos y objetivo verificable; ficha de autoevaluación privada reutilizable al finalizar la sesión 08.
 - Introducción a investigación de mercados, cliente, necesidad, competencia, propuesta de valor y cuatro tipos de canales de venta; miniejercicio de preguntas e hipótesis para conectar con Google Trends.
