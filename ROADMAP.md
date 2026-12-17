@@ -6,9 +6,12 @@ Seis sesiones iniciales de comercio electrónico e IA.
 ## v0.2.0 — Commerce LAB
 Ocho sesiones de iniciación, herramientas candidatas, plantillas portables, fabricación digital y seguimiento anual sin desarrollar plataforma propia.
 
+## v0.3.0 — Edición enero–febrero 2027
+Siete sesiones de 120 minutos; [programa vigente](PROGRAMA-2027.md). Comparación de plataformas de tienda online sin desarrollo web. Las guías de ocho sesiones se mantienen como recursos ampliados.
+
 ## Siguientes pasos propuestos
 1. Diagnóstico de participantes y prueba comparativa de herramientas gratuitas; registrar fecha y fuentes oficiales.
-2. Preparar guías prácticas, capturas propias y casos de reventa y producción local.
+2. Adaptar guías y ejercicios existentes al nuevo itinerario y preparar guías prácticas, capturas propias y casos de reventa y producción local.
 3. Validar plantillas SVG/DXF, pruebas de corte, reseñadores y prensas de relieve si se incorporan.
 4. Configurar formulario y hoja institucional privada con autorización y permisos; pilotar el registro de enlaces.
 5. Impartir las sesiones, recoger evidencias y ajustar tiempos. Acompañamiento trimestral y evaluación a 12 meses.

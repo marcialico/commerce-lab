@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## [0.3.0] — 2026-12-17
+- Edición enero–febrero 2027: siete sesiones de 120 minutos, 14 horas totales, de 19:30 a 21:30.
+- Nuevo programa docente con calendario, objetivos, prácticas y entregables. Comparación de plataformas para tienda propia sin desarrollo web, instalación técnica ni contratación obligatoria.
+- Se conservan las guías originales de 150 minutos como material ampliado; queda pendiente la adaptación detallada de cada guía y el pilotaje.
+- Calendario laboral de Logrosán contrastado con el DOE; queda pendiente resolver posibles solapamientos con otros talleres antes de anunciar.
+
 ## [0.2.5] — 2026-12-15
 - Sesión 02: desarrollo de los dos primeros bloques (55 minutos): anatomía de fichas comerciales fiables, identificadores SKU y organización del catálogo maestro portable; fotografía de producto con móvil, luz indirecta y materiales sencillos.
 - Ejercicio con ficha base, tres referencias, cinco tipos de tomas, organización de originales y criterios de revisión; adaptaciones a artesanía, arte, reventa y servicios.

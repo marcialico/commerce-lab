@@ -2,27 +2,30 @@
 ## Laboratorio de Comercio Digital
 **Digitaliza, vende y haz crecer tu negocio.**
 
-Circular FAB de Logrosán · Programa formativo v0.2.5
+Circular FAB de Logrosán · Programa formativo v0.3.0
 
 Taller práctico de iniciación para empresas, pequeños comercios, autónomos, artesanos y personas emprendedoras con conocimientos digitales básicos. Combina comercio digital, gestión comercial, fabricación digital y fidelización, con IA como recurso transversal.
 
-## Itinerario — 20 horas
-| Sesión | Duración | Guía | Práctica |
-|---|---:|---|---|
-| 01. Descubre nuevas oportunidades para tu negocio | 150 min | [Manual](sesiones/01-estrategia.md) | [Ejercicio](ejercicios/01-estrategia.md) |
-| 02. Crea un catálogo profesional de tus productos | 150 min | [Manual](sesiones/02-catalogo.md) | [Ejercicio](ejercicios/02-catalogo.md) |
-| 03. Organiza y gestiona tu negocio | 150 min | [Manual](sesiones/03-inventario.md) | [Ejercicio](ejercicios/03-inventario.md) |
-| 04. Vende en Internet y accede a nuevos mercados | 150 min | [Manual](sesiones/04-marketplaces.md) | [Ejercicio](ejercicios/04-marketplaces.md) |
-| 05. Conecta con tus clientes y desarrolla tus canales de venta directa | 150 min | [Manual](sesiones/05-venta-directa.md) | [Ejercicio](ejercicios/05-venta-directa.md) |
-| 06. Packaging, etiquetado y fabricación digital | 150 min | [Manual](sesiones/06-packaging.md) | [Ejercicio](ejercicios/06-packaging.md) |
-| 07. Productos conectados y fidelización de clientes | 150 min | [Manual](sesiones/07-fidelizacion.md) | [Ejercicio](ejercicios/07-fidelizacion.md) |
-| 08. Gestiona, analiza y haz crecer tu negocio | 150 min | [Manual](sesiones/08-gestion.md) | [Ejercicio](ejercicios/08-gestion.md) |
-| **Total** | **20 h** | | |
+## Itinerario vigente — 14 horas
+Edición enero–febrero de 2027, presencial, de 19:30 a 21:30 (hora peninsular española).
+
+| Sesión | Fecha | Contenido | Duración |
+|---|---|---|---:|
+| 1 | 13/01/2027 | Investigación de mercado e IA | 120 min |
+| 2 | 14/01/2027 | Catálogo digital y fotografía | 120 min |
+| 3 | 20/01/2027 | Inventario, costes y precios | 120 min |
+| 4 | 27/01/2027 | Marketplaces y venta directa | 120 min |
+| 5 | 28/01/2027 | Herramientas para tener tu propia tienda online | 120 min |
+| 6 | 03/02/2027 | Packaging, etiquetado y fidelización | 120 min |
+| 7 | 04/02/2027 | Marketing digital y plan de crecimiento | 120 min |
+| **Total** | | | **14 h** |
+
+[Programa docente de 14 horas](PROGRAMA-2027.md) con agendas, entregables y enlaces a los recursos existentes. Las ocho guías y ejercicios originales de 150 minutos se conservan como material ampliado; no son el calendario vigente. Se adaptarán individualmente antes de impartir.
 
 ## Metodología
 Cada participante trabaja con un producto o negocio propio autorizado, o un caso ficticio. Se crea un catálogo portable, se selecciona una herramienta de gestión gratuita adaptada a cada perfil y se preparan canales de venta local, nacional y europea. Se fabrica un recurso comercial y se simula el ciclo de venta completo. Dos itinerarios: economía circular/reventa y empresas/producción propia.
 
-No se desarrollará Commerce LAB Manager ni ninguna plataforma propia. No se impone una aplicación única ni se exige contratar suscripciones. Las herramientas candidatas se prueban antes de cada sesión; se priorizan uso comercial permitido, facilidad, importación/exportación, privacidad y continuidad. Alojamiento, comisiones, envíos y materiales pueden tener coste. La tienda propia es opcional.
+No se desarrollará Commerce LAB Manager ni ninguna plataforma propia. No se impone una aplicación única ni se exige contratar suscripciones. Las herramientas candidatas se prueban antes de cada sesión; se priorizan uso comercial permitido, facilidad, importación/exportación, privacidad y continuidad. Alojamiento, comisiones, envíos y materiales pueden tener coste. La sesión de tienda online enseña a comparar y conocer plataformas existentes, no a diseñar, programar, instalar ni publicar una tienda desde cero. Se permiten demostraciones de interfaces y simulaciones, sin contratación obligatoria ni publicación real.
 
 ## Recursos
 - [Selección de herramientas](herramientas/README.md) y [matriz de decisión](herramientas/matriz-seleccion.md)

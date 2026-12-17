@@ -13,7 +13,8 @@ No constituyen una selección cerrada ni una comprobación actual de planes. Ant
 | Crosslisting | Ruit, Redrip y alternativas | Evaluar plan gratuito y autorización de marketplaces; no exigir extensiones |
 | Marketplaces | Vinted, Wallapop, eBay, Etsy | Seleccionar según categoría, vendedor profesional y mercado |
 | Venta directa | WhatsApp Business, Facebook Marketplace, Instagram, Google Business Profile | Configuración según elegibilidad |
-| Tienda opcional | WooCommerce | Puede requerir alojamiento, dominio y comisiones |
+| Plataformas de tienda online | Shopify, Wix, Ecwid, Odoo eCommerce | Comparar herramientas alojadas, cuotas, pagos, exportación y facilidad; demostraciones sin contratación |
+| Alternativas autogestionadas | WooCommerce, PrestaShop | Conocer opciones y costes de alojamiento, dominio, mantenimiento y soporte; sin instalación en clase |
 | Packaging | TemplateMaker, Inkscape | Validar archivos y medidas |
 | Fabricación | Tinkercad, MakerWorld, software de máquinas | Revisar licencias de diseños y compatibilidad |
 | Fidelización | QR, NFC Tools, Brevo | No condicionar reseñas a recompensas; permiso para promociones |
